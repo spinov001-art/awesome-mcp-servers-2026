@@ -74,6 +74,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 
 | Server | Description | Free? |
 |--------|-------------|-------|
+| [Dash](https://github.com/dash-pup/dash-mcp) | Hosted MCP server connecting AI clients to Dash, the AI teammate you can text or email, and its workspace tools and connected apps | Paid Dash workspace |
 | [Google Drive MCP](https://github.com/anthropics/mcp-gdrive) | Read Google Drive files | ✅ |
 | [Notion MCP](https://github.com/anthropics/mcp-notion) | Notion pages and databases | ✅ |
 | [Lead Finder MCP](https://apify.com/knotless_cadence/mcp-lead-finder) | Find emails, tech stacks | Apify credits |
