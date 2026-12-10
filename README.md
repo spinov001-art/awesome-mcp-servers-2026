@@ -79,6 +79,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 | [Lead Finder MCP](https://apify.com/knotless_cadence/mcp-lead-finder) | Find emails, tech stacks | Apify credits |
 | [Trend Detector MCP](https://apify.com/knotless_cadence/mcp-trend-detector) | Emerging tech trends | Apify credits |
 | [Memory MCP](https://github.com/anthropics/mcp-memory) | Persistent memory for AI | ✅ |
+| [Ultra](https://github.com/ultramcp/ultra-plugins) | Team knowledge base, skills and work cards for AI agents, remote MCP with OAuth | ✅ |
 
 ## AI & ML
 
