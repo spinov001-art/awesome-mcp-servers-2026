@@ -87,6 +87,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 | [EverArt MCP](https://github.com/anthropics/mcp-everart) | AI image generation | API key |
 | [Brave Search MCP](https://github.com/anthropics/mcp-brave-search) | Web search via Brave | API key |
 | [Sequential Thinking MCP](https://github.com/anthropics/mcp-sequential-thinking) | Step-by-step reasoning | ✅ |
+| [SealedIn MCP](https://sealedin.ai/mcp) | Model, price and docs discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes | Free public discovery; inference separate and prepaid |
 
 ## Self-Hosted
 
