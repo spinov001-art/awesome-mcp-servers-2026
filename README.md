@@ -87,6 +87,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 | [EverArt MCP](https://github.com/anthropics/mcp-everart) | AI image generation | API key |
 | [Brave Search MCP](https://github.com/anthropics/mcp-brave-search) | Web search via Brave | API key |
 | [Sequential Thinking MCP](https://github.com/anthropics/mcp-sequential-thinking) | Step-by-step reasoning | ✅ |
+| [Wan MCP](https://github.com/AceDataCloud/WanMCP) | Generate video from text or reference frames and retrieve results by task ID. | Metered API |
 
 ## Self-Hosted
 
