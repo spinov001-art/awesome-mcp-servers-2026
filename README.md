@@ -58,6 +58,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 | [Reddit MCP Scraper](https://apify.com/crawlerbros/reddit-mcp-scraper) | Reddit posts and comments | Apify credits |
 | [Slack MCP](https://github.com/anthropics/mcp-slack) | Read/send Slack messages | ✅ |
 | [Bluesky MCP](https://github.com/keturiosakys/bluesky-context) | Bluesky social posts | ✅ |
+| [Sofia MCP](https://github.com/badjilounes/sofia-mcp) | Draft posts, schedule them and read social performance metrics | Free tier |
 | [Social Monitor MCP](https://apify.com/knotless_cadence/mcp-social-monitor) | Multi-platform social monitoring | Apify credits |
 
 ## Developer Tools
