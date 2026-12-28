@@ -84,6 +84,7 @@ AI Assistant ←→ MCP Client ←→ MCP Server ←→ External API/Database
 
 | Server | Description | Free? |
 |--------|-------------|-------|
+| [APIMaster MCP](https://apimaster.ai/mcp/setup) | Image and video generation with task lookup | OAuth, paid generation |
 | [EverArt MCP](https://github.com/anthropics/mcp-everart) | AI image generation | API key |
 | [Brave Search MCP](https://github.com/anthropics/mcp-brave-search) | Web search via Brave | API key |
 | [Sequential Thinking MCP](https://github.com/anthropics/mcp-sequential-thinking) | Step-by-step reasoning | ✅ |
